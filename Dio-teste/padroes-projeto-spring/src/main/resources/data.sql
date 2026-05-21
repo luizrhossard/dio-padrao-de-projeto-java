@@ -1,0 +1,2 @@
+-- Dados iniciais para teste (comentado - R2 não suporta direto)
+-- Usar endpoint /api/produtos/seed para popular via código
